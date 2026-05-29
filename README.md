@@ -89,6 +89,7 @@ duolingo-clone/
   |- public/
   |- scripts/
     |-- prod.ts
+    |-- seed-geo.ts
   |- store/
     |-- use-exit-modal.ts
     |-- use-hearts-modal.ts
@@ -104,6 +105,7 @@ duolingo-clone/
   |- environment.d.ts
   |- eslint.config.mjs
   |- next.config.ts
+  |- package-lock.json
   |- package.json
   |- postcss.config.js
   |- proxy.ts
